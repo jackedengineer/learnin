@@ -17,17 +17,17 @@
   "dependencies": {
     "@doubtless/db": "workspace:*",
     "@doubtless/schemas": "workspace:*",
-    "@hono/zod-openapi": "1.6.3",
+    "@hono/zod-openapi": "1.6.4",
     "aws4fetch": "1.0.20",
-    "better-auth": "1.7.18",
+    "better-auth": "1.7.30",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.16",
+    "hono": "4.13.24",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "typescript": "~6.0.3",
-    "vitest": "5.1.0",
-    "wrangler": "4.158.0"
+    "vitest": "5.1.2",
+    "wrangler": "4.171.1"
   }
 }
